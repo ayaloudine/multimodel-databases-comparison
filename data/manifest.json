@@ -1,0 +1,22 @@
+{
+  "lignes": {
+    "enseigne.jsonl": 73,
+    "etudiants.jsonl": 1000,
+    "formations.jsonl": 10,
+    "inscriptions.jsonl": 3003,
+    "professeurs.jsonl": 50,
+    "sessions.jsonl": 1000
+  },
+  "parametres": {
+    "etudiants": 1000,
+    "formations": 10,
+    "inscriptions_par_etudiant": 3,
+    "professeurs": 50,
+    "sessions": 1000
+  },
+  "seed": 42,
+  "versions": {
+    "faker": "40.63.0",
+    "python": "3.13.18"
+  }
+}

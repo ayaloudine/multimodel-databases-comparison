@@ -1,0 +1,50 @@
+{"departement": "Informatique", "email": "prof1@univ.ma", "grade": "Assistant", "id": "P0001", "nom": "Riou", "prenom": "Frédéric"}
+{"departement": "Génie", "email": "prof2@univ.ma", "grade": "Maître de conférences", "id": "P0002", "nom": "Laurent", "prenom": "Nicole"}
+{"departement": "Physique", "email": "prof3@univ.ma", "grade": "Maître de conférences", "id": "P0003", "nom": "Paris", "prenom": "Patrick"}
+{"departement": "Mathématiques", "email": "prof4@univ.ma", "grade": "Assistant", "id": "P0004", "nom": "Hubert", "prenom": "Guillaume"}
+{"departement": "Physique", "email": "prof5@univ.ma", "grade": "Assistant", "id": "P0005", "nom": "Gallet", "prenom": "François"}
+{"departement": "Informatique", "email": "prof6@univ.ma", "grade": "Maître de conférences", "id": "P0006", "nom": "Labbé", "prenom": "Nicole"}
+{"departement": "Informatique", "email": "prof7@univ.ma", "grade": "Maître de conférences", "id": "P0007", "nom": "Morvan", "prenom": "Emmanuel"}
+{"departement": "Physique", "email": "prof8@univ.ma", "grade": "Professeur", "id": "P0008", "nom": "Maury", "prenom": "Audrey"}
+{"departement": "Physique", "email": "prof9@univ.ma", "grade": "Assistant", "id": "P0009", "nom": "David", "prenom": "Antoine"}
+{"departement": "Génie", "email": "prof10@univ.ma", "grade": "Maître de conférences", "id": "P0010", "nom": "Morin", "prenom": "Martin"}
+{"departement": "Biologie", "email": "prof11@univ.ma", "grade": "Assistant", "id": "P0011", "nom": "Rey", "prenom": "Corinne"}
+{"departement": "Chimie", "email": "prof12@univ.ma", "grade": "Assistant", "id": "P0012", "nom": "Marion", "prenom": "André"}
+{"departement": "Biologie", "email": "prof13@univ.ma", "grade": "Maître de conférences", "id": "P0013", "nom": "Guilbert", "prenom": "Louis"}
+{"departement": "Génie", "email": "prof14@univ.ma", "grade": "Professeur", "id": "P0014", "nom": "Auger", "prenom": "Manon"}
+{"departement": "Physique", "email": "prof15@univ.ma", "grade": "Professeur", "id": "P0015", "nom": "Boutin", "prenom": "Émilie"}
+{"departement": "Mathématiques", "email": "prof16@univ.ma", "grade": "Professeur", "id": "P0016", "nom": "Humbert", "prenom": "Matthieu"}
+{"departement": "Informatique", "email": "prof17@univ.ma", "grade": "Assistant", "id": "P0017", "nom": "Pons", "prenom": "Jacqueline"}
+{"departement": "Génie", "email": "prof18@univ.ma", "grade": "Assistant", "id": "P0018", "nom": "Lopes", "prenom": "Suzanne"}
+{"departement": "Physique", "email": "prof19@univ.ma", "grade": "Assistant", "id": "P0019", "nom": "Robert", "prenom": "Patricia"}
+{"departement": "Mathématiques", "email": "prof20@univ.ma", "grade": "Assistant", "id": "P0020", "nom": "Leroux", "prenom": "Marthe"}
+{"departement": "Chimie", "email": "prof21@univ.ma", "grade": "Maître de conférences", "id": "P0021", "nom": "Briand", "prenom": "Zacharie"}
+{"departement": "Chimie", "email": "prof22@univ.ma", "grade": "Professeur", "id": "P0022", "nom": "Lopes", "prenom": "Honoré"}
+{"departement": "Physique", "email": "prof23@univ.ma", "grade": "Assistant", "id": "P0023", "nom": "Fabre", "prenom": "Paulette"}
+{"departement": "Physique", "email": "prof24@univ.ma", "grade": "Maître de conférences", "id": "P0024", "nom": "Marques", "prenom": "François"}
+{"departement": "Mathématiques", "email": "prof25@univ.ma", "grade": "Professeur", "id": "P0025", "nom": "Morin", "prenom": "Alex"}
+{"departement": "Physique", "email": "prof26@univ.ma", "grade": "Professeur", "id": "P0026", "nom": "Pereira", "prenom": "Agathe"}
+{"departement": "Génie", "email": "prof27@univ.ma", "grade": "Professeur", "id": "P0027", "nom": "Barre", "prenom": "Josette"}
+{"departement": "Informatique", "email": "prof28@univ.ma", "grade": "Professeur", "id": "P0028", "nom": "Aubry", "prenom": "Susan"}
+{"departement": "Génie", "email": "prof29@univ.ma", "grade": "Assistant", "id": "P0029", "nom": "Bertrand", "prenom": "Nathalie"}
+{"departement": "Biologie", "email": "prof30@univ.ma", "grade": "Professeur", "id": "P0030", "nom": "Jacques", "prenom": "Élise"}
+{"departement": "Mathématiques", "email": "prof31@univ.ma", "grade": "Assistant", "id": "P0031", "nom": "Denis", "prenom": "Alexandria"}
+{"departement": "Chimie", "email": "prof32@univ.ma", "grade": "Maître de conférences", "id": "P0032", "nom": "Chevalier", "prenom": "Françoise"}
+{"departement": "Physique", "email": "prof33@univ.ma", "grade": "Professeur", "id": "P0033", "nom": "Cousin", "prenom": "Véronique"}
+{"departement": "Génie", "email": "prof34@univ.ma", "grade": "Professeur", "id": "P0034", "nom": "Techer", "prenom": "Laure"}
+{"departement": "Mathématiques", "email": "prof35@univ.ma", "grade": "Professeur", "id": "P0035", "nom": "Étienne", "prenom": "Hortense"}
+{"departement": "Physique", "email": "prof36@univ.ma", "grade": "Assistant", "id": "P0036", "nom": "Olivier", "prenom": "Maryse"}
+{"departement": "Mathématiques", "email": "prof37@univ.ma", "grade": "Assistant", "id": "P0037", "nom": "Muller", "prenom": "Benjamin"}
+{"departement": "Physique", "email": "prof38@univ.ma", "grade": "Maître de conférences", "id": "P0038", "nom": "Peltier", "prenom": "Michel"}
+{"departement": "Physique", "email": "prof39@univ.ma", "grade": "Assistant", "id": "P0039", "nom": "Leleu", "prenom": "Stéphane"}
+{"departement": "Mathématiques", "email": "prof40@univ.ma", "grade": "Professeur", "id": "P0040", "nom": "Chevalier", "prenom": "Dominique"}
+{"departement": "Génie", "email": "prof41@univ.ma", "grade": "Maître de conférences", "id": "P0041", "nom": "Rey", "prenom": "Eugène"}
+{"departement": "Mathématiques", "email": "prof42@univ.ma", "grade": "Professeur", "id": "P0042", "nom": "Gillet", "prenom": "Roger"}
+{"departement": "Chimie", "email": "prof43@univ.ma", "grade": "Maître de conférences", "id": "P0043", "nom": "De Sousa", "prenom": "Luce"}
+{"departement": "Génie", "email": "prof44@univ.ma", "grade": "Maître de conférences", "id": "P0044", "nom": "Marchal", "prenom": "Isaac"}
+{"departement": "Mathématiques", "email": "prof45@univ.ma", "grade": "Maître de conférences", "id": "P0045", "nom": "Lemaître", "prenom": "Adrienne"}
+{"departement": "Mathématiques", "email": "prof46@univ.ma", "grade": "Assistant", "id": "P0046", "nom": "Lacroix", "prenom": "Marguerite"}
+{"departement": "Génie", "email": "prof47@univ.ma", "grade": "Professeur", "id": "P0047", "nom": "Da Costa", "prenom": "Martine"}
+{"departement": "Biologie", "email": "prof48@univ.ma", "grade": "Maître de conférences", "id": "P0048", "nom": "Normand", "prenom": "Madeleine"}
+{"departement": "Génie", "email": "prof49@univ.ma", "grade": "Professeur", "id": "P0049", "nom": "Guérin", "prenom": "Julie"}
+{"departement": "Chimie", "email": "prof50@univ.ma", "grade": "Professeur", "id": "P0050", "nom": "Bousquet", "prenom": "Jean"}
