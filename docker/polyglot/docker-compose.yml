@@ -1,0 +1,44 @@
+
+services:
+  mongodb:
+    image: mongo:7.0
+    container_name: polyglot-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: multimodel_db
+    volumes:
+      - mongodb_data:/data/db
+    mem_limit: 1200m
+
+  neo4j:
+    image: neo4j:5
+    container_name: polyglot-neo4j
+    restart: unless-stopped
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    environment:
+      NEO4J_AUTH: neo4j/projet2026
+      NEO4J_server_memory_heap_initial__size: 256m
+      NEO4J_server_memory_heap_max__size: 512m
+    volumes:
+      - neo4j_data:/data
+    mem_limit: 1200m
+
+  redis:
+    image: redis:7
+    container_name: polyglot-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    command: redis-server --appendonly yes
+    volumes:
+      - redis_data:/data
+    mem_limit: 256m
+
+volumes:
+  mongodb_data:
+  neo4j_data:
+  redis_data:
