@@ -1,0 +1,14 @@
+services:
+  arangodb:
+    image: arangodb:3.12
+    container_name: arango
+    environment:
+      - ARANGO_ROOT_PASSWORD=motdepasse
+    ports:
+      - "8529:8529"
+    mem_limit: 4g
+    volumes:
+      - arango_data:/var/lib/arangodb3
+
+volumes:
+  arango_data:

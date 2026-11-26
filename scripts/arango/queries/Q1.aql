@@ -1,0 +1,3 @@
+FOR e IN etudiants
+FILTER e.id == @etudiant_id
+RETURN e

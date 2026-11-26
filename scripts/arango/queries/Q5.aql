@@ -1,0 +1,17 @@
+
+LET professeur = FIRST(
+    FOR p IN professeurs
+        FILTER p.id == @professeur_id
+        RETURN p
+)
+
+FILTER professeur != null
+
+FOR formation IN 1..1 OUTBOUND professeur enseigne
+    FOR etudiant IN 1..1 INBOUND formation inscrit_a
+        RETURN DISTINCT {
+            id: etudiant.id,
+            nom: etudiant.nom,
+            prenom: etudiant.prenom,
+            email: etudiant.email
+        }

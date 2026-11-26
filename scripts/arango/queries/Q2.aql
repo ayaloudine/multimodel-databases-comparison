@@ -1,0 +1,25 @@
+
+LET etudiant = FIRST(
+    FOR e IN etudiants
+        FILTER e.id == @etudiant_id
+        RETURN e
+)
+
+FILTER etudiant != null
+
+LET formations = (
+    FOR formation, inscription IN 1..1 OUTBOUND etudiant inscrit_a
+        RETURN {
+            id: formation.id,
+            nom: formation.nom,
+            niveau: formation.niveau,
+            duree_semestres: formation.duree_semestres,
+            date_inscription: inscription.date_inscription,
+            statut: inscription.statut
+        }
+)
+
+RETURN {
+    etudiant: etudiant,
+    formations: formations
+}

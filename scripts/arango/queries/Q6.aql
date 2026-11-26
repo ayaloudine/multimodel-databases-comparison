@@ -1,0 +1,3 @@
+FOR s IN sessions
+    FILTER s._key == @token
+    RETURN s
