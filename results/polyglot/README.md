@@ -1,1 +1,1 @@
-# Resultats des benchmarks de l'architecture B 
+# Resultats des benchmarks de l'architecture B
