@@ -1,0 +1,56 @@
+{
+    "date": "2026-12-05T20:43:47.576037+00:00",
+    "details": {
+        "Q1": {
+            "cardinalites_identiques": true,
+            "nombre_A": 1,
+            "nombre_B": 1,
+            "parametres_identiques": true,
+            "resultats_identiques": true,
+            "statut": "PASS"
+        },
+        "Q2": {
+            "cardinalites_identiques": true,
+            "nombre_A": 2,
+            "nombre_B": 2,
+            "parametres_identiques": true,
+            "resultats_identiques": true,
+            "statut": "PASS"
+        },
+        "Q3": {
+            "cardinalites_identiques": true,
+            "nombre_A": 304,
+            "nombre_B": 304,
+            "parametres_identiques": true,
+            "resultats_identiques": true,
+            "statut": "PASS"
+        },
+        "Q4": {
+            "cardinalites_identiques": true,
+            "nombre_A": 2,
+            "nombre_B": 2,
+            "parametres_identiques": true,
+            "resultats_identiques": true,
+            "statut": "PASS"
+        },
+        "Q5": {
+            "cardinalites_identiques": true,
+            "nombre_A": 519,
+            "nombre_B": 519,
+            "parametres_identiques": true,
+            "resultats_identiques": true,
+            "statut": "PASS"
+        },
+        "Q6": {
+            "cardinalites_identiques": true,
+            "nombre_A": 1,
+            "nombre_B": 1,
+            "parametres_identiques": true,
+            "resultats_identiques": true,
+            "statut": "PASS"
+        }
+    },
+    "nombre_requetes": 6,
+    "requetes_validees": 6,
+    "validation_globale": true
+}

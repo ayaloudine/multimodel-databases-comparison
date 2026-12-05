@@ -1,0 +1,58 @@
+
+services:
+  mongodb:
+    image: mongo:7.0
+    container_name: polyglot-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: multimodel_db
+    mem_limit: 768m
+    cpus: 0.375
+    volumes:
+      - polyglot_mongodb_data:/data/db
+      - mongodb_config:/data/configdb
+
+  neo4j:
+    image: neo4j:5
+    container_name: polyglot-neo4j
+    restart: unless-stopped
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    environment:
+      NEO4J_AUTH: ${NEO4J_AUTH:?Définir NEO4J_AUTH dans .env}
+      NEO4J_server_memory_heap_initial__size: 256m
+      NEO4J_server_memory_heap_max__size: 512m
+    mem_limit: 1024m
+    cpus: 0.375
+    volumes:
+      - polyglot_neo4j_data:/data
+      - neo4j_logs:/logs
+
+  redis:
+    image: redis:7
+    container_name: polyglot-redis
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "6379:6379"
+    mem_limit: 256m
+    cpus: 0.25
+    volumes:
+      - polyglot_redis_data:/data
+
+volumes:
+  polyglot_mongodb_data:
+    external: true
+  polyglot_neo4j_data:
+    external: true
+  polyglot_redis_data:
+    external: true
+  mongodb_config:
+    external: true
+    name: 4338619d5561362c3c1ccef7ed118d110831d3a6a575fe1a52498e16cbfedd32
+  neo4j_logs:
+    external: true
+    name: 325e0e293259c88665b9cbe02c02dd92975ef1fe05c70962209a37198d67cee3

@@ -1,0 +1,15 @@
+﻿architecture,categorie,fichier,langage,lignes_totales,lignes_vides,lignes_code,lignes_commentaires,lignes_docstrings,fonctions_python,classes_python,taille_octets,imports
+A,chargement,scripts/arango/load_arango.py,Python,356,103,207,46,0,5,0,8782,"arango, dotenv, json, os, pathlib"
+A,requetes,scripts/arango/queries_a.py,Python,93,30,57,2,4,4,1,2058,"arango, dotenv, json, os, pathlib"
+A,requetes,scripts/arango/queries/Q1.aql,AQL,11,0,11,0,0,0,0,282,
+A,requetes,scripts/arango/queries/Q2.aql,AQL,33,3,30,0,0,0,0,939,
+A,requetes,scripts/arango/queries/Q3.aql,AQL,17,2,15,0,0,0,0,496,
+A,requetes,scripts/arango/queries/Q4.aql,AQL,16,2,14,0,0,0,0,395,
+A,requetes,scripts/arango/queries/Q5.aql,AQL,21,3,18,0,0,0,0,524,
+A,requetes,scripts/arango/queries/Q6.aql,AQL,9,0,9,0,0,0,0,215,
+A,exportation,scripts/arango/export_resultats_A.py,Python,93,30,59,0,4,2,0,1975,"json, pathlib, queries_a, sys"
+B,chargement,scripts/polyglot/import_mongodb.py,Python,91,23,65,3,0,2,0,2368,"json, pathlib, pymongo"
+B,chargement,scripts/polyglot/import_neo4j.py,Python,174,42,132,0,0,5,0,4281,"dotenv, json, neo4j, os, pathlib"
+B,chargement,scripts/polyglot/import_redis.py,Python,47,9,38,0,0,2,0,1435,"json, pathlib, redis"
+B,requetes,scripts/polyglot/queries_b.py,Python,337,88,216,34,8,11,1,8767,"dotenv, json, neo4j, os, pathlib, pymongo, redis"
+B,exportation,scripts/polyglot/export_resultats_B.py,Python,81,15,53,1,14,2,0,2655,"json, pathlib, queries_b, sys"

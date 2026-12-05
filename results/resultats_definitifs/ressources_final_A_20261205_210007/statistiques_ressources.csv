@@ -1,0 +1,2 @@
+﻿architecture,conteneur,nombre_echantillons,cpu_moyen_pourcent,cpu_median_pourcent,cpu_min_pourcent,cpu_max_pourcent,cpu_ecart_type_pourcent,ram_moyenne_mib,ram_mediane_mib,ram_min_mib,ram_max_mib,ram_ecart_type_mib
+A,arango,61,9.80720039440966,10.002371134020619,6.805230769230769,11.72979381443299,1.00952424252244,166.37058145491804,166.64453125,162.0625,168.08203125,1.4061567669125914

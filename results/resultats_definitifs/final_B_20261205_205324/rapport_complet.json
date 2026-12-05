@@ -1,0 +1,4455 @@
+{
+    "projet": "Comparaison de bases de donnees multimodeles",
+    "architecture": "B",
+    "mode": "final",
+    "date_execution": "2026-12-05T20:53:24.417778+00:00",
+    "debut_execution": "2026-12-05T20:52:57.429126+00:00",
+    "fin_execution": "2026-12-05T20:53:24.417778+00:00",
+    "environnement": {
+        "python": "3.13.7",
+        "systeme": "Windows-11-10.0.26300-SP0",
+        "processeur": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+    },
+    "configuration": {
+        "warmup": 1,
+        "repetitions_par_serie": 30,
+        "nombre_series": 3
+    },
+    "ressources": {
+        "cpu": 1.0,
+        "ram_mib": 2048.0,
+        "conteneurs": [
+            "polyglot-mongodb",
+            "polyglot-neo4j",
+            "polyglot-redis"
+        ]
+    },
+    "dataset": {
+        "seed": 42,
+        "etudiants": 1000,
+        "professeurs": 50,
+        "formations": 10,
+        "inscriptions": 3003,
+        "enseigne": 73,
+        "sessions": 1000
+    },
+    "parametres": {
+        "Q1": {
+            "description": "Recherche d'un etudiant par identifiant",
+            "etudiant_id": "E000001"
+        },
+        "Q2": {
+            "description": "Profil et formations d'un etudiant",
+            "etudiant_id": "E000001"
+        },
+        "Q3": {
+            "description": "Recherche des etudiants d'une formation",
+            "formation_id": "F001"
+        },
+        "Q4": {
+            "description": "Recherche des formations d'un professeur",
+            "professeur_id": "P0004"
+        },
+        "Q5": {
+            "description": "Recherche des etudiants d'un professeur",
+            "professeur_id": "P0004"
+        },
+        "Q6": {
+            "description": "Recherche d'une session par token",
+            "token": "af8f8cf0451a9ec71cdde8ca7bfeadd1"
+        }
+    },
+    "nombre_mesures_A": 0,
+    "nombre_mesures_B": 540,
+    "nombre_mesures": 540,
+    "mesures_brutes": [
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 1,
+            "temps_ms": 2.2427,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 2,
+            "temps_ms": 1.8504,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 3,
+            "temps_ms": 1.6818,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 4,
+            "temps_ms": 1.7812,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 5,
+            "temps_ms": 2.0566,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 6,
+            "temps_ms": 2.086,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 7,
+            "temps_ms": 3.2084,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 8,
+            "temps_ms": 1.8514,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 9,
+            "temps_ms": 1.508,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 10,
+            "temps_ms": 1.65,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 11,
+            "temps_ms": 1.3339,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 12,
+            "temps_ms": 1.4935,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 13,
+            "temps_ms": 1.6418,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 14,
+            "temps_ms": 1.3753,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 15,
+            "temps_ms": 1.1482,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 16,
+            "temps_ms": 1.3592,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 17,
+            "temps_ms": 2.0931,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 18,
+            "temps_ms": 1.3535,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 19,
+            "temps_ms": 1.3301,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 20,
+            "temps_ms": 1.3458,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 21,
+            "temps_ms": 1.3538,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 22,
+            "temps_ms": 1.4658,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 23,
+            "temps_ms": 2.15,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 24,
+            "temps_ms": 2.0788,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 25,
+            "temps_ms": 3.2129,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 26,
+            "temps_ms": 2.8357,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 27,
+            "temps_ms": 2.1078,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 28,
+            "temps_ms": 1.5312,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 29,
+            "temps_ms": 1.903,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q1",
+            "repetition": 30,
+            "temps_ms": 2.1078,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 1,
+            "temps_ms": 88.2238,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 2,
+            "temps_ms": 11.2167,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 3,
+            "temps_ms": 11.0358,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 4,
+            "temps_ms": 9.1994,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 5,
+            "temps_ms": 74.938,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 6,
+            "temps_ms": 10.3003,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 7,
+            "temps_ms": 83.5819,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 8,
+            "temps_ms": 10.4075,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 9,
+            "temps_ms": 9.4619,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 10,
+            "temps_ms": 95.4951,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 11,
+            "temps_ms": 93.965,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 12,
+            "temps_ms": 9.2676,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 13,
+            "temps_ms": 81.3111,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 14,
+            "temps_ms": 10.2525,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 15,
+            "temps_ms": 9.2443,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 16,
+            "temps_ms": 10.8311,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 17,
+            "temps_ms": 73.8062,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 18,
+            "temps_ms": 9.2616,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 19,
+            "temps_ms": 10.9898,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 20,
+            "temps_ms": 80.4698,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 21,
+            "temps_ms": 9.3345,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 22,
+            "temps_ms": 10.637,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 23,
+            "temps_ms": 80.3137,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 24,
+            "temps_ms": 11.6863,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 25,
+            "temps_ms": 83.3187,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 26,
+            "temps_ms": 9.0415,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 27,
+            "temps_ms": 8.6242,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 28,
+            "temps_ms": 8.1452,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 29,
+            "temps_ms": 79.5927,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q2",
+            "repetition": 30,
+            "temps_ms": 9.0548,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 1,
+            "temps_ms": 116.6668,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 2,
+            "temps_ms": 93.3672,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 3,
+            "temps_ms": 94.9696,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 4,
+            "temps_ms": 105.5679,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 5,
+            "temps_ms": 96.9327,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 6,
+            "temps_ms": 190.6869,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 7,
+            "temps_ms": 100.938,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 8,
+            "temps_ms": 103.7727,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 9,
+            "temps_ms": 103.9195,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 10,
+            "temps_ms": 187.0647,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 11,
+            "temps_ms": 20.2116,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 12,
+            "temps_ms": 90.1477,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 13,
+            "temps_ms": 104.5665,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 14,
+            "temps_ms": 102.3481,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 15,
+            "temps_ms": 95.4562,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 16,
+            "temps_ms": 106.4792,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 17,
+            "temps_ms": 96.26,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 18,
+            "temps_ms": 101.0555,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 19,
+            "temps_ms": 100.8119,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 20,
+            "temps_ms": 97.9953,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 21,
+            "temps_ms": 99.0836,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 22,
+            "temps_ms": 96.763,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 23,
+            "temps_ms": 97.376,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 24,
+            "temps_ms": 93.3026,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 25,
+            "temps_ms": 17.79,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 26,
+            "temps_ms": 94.4199,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 27,
+            "temps_ms": 94.6704,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 28,
+            "temps_ms": 104.0088,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 29,
+            "temps_ms": 98.1675,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q3",
+            "repetition": 30,
+            "temps_ms": 96.9335,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 1,
+            "temps_ms": 6.4931,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 2,
+            "temps_ms": 5.6951,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 3,
+            "temps_ms": 79.7689,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 4,
+            "temps_ms": 8.5513,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 5,
+            "temps_ms": 5.3444,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 6,
+            "temps_ms": 5.1808,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 7,
+            "temps_ms": 5.0016,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 8,
+            "temps_ms": 80.1066,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 9,
+            "temps_ms": 5.0968,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 10,
+            "temps_ms": 10.6029,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 11,
+            "temps_ms": 86.9181,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 12,
+            "temps_ms": 5.2252,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 13,
+            "temps_ms": 4.7762,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 14,
+            "temps_ms": 85.7248,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 15,
+            "temps_ms": 5.3006,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 16,
+            "temps_ms": 5.1169,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 17,
+            "temps_ms": 5.0788,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 18,
+            "temps_ms": 83.8937,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 19,
+            "temps_ms": 7.1182,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 20,
+            "temps_ms": 11.8705,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 21,
+            "temps_ms": 82.0753,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 22,
+            "temps_ms": 6.3851,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 23,
+            "temps_ms": 6.0071,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 24,
+            "temps_ms": 90.3157,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 25,
+            "temps_ms": 5.1852,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 26,
+            "temps_ms": 89.0343,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 27,
+            "temps_ms": 8.314,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 28,
+            "temps_ms": 5.0975,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 29,
+            "temps_ms": 5.0509,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q4",
+            "repetition": 30,
+            "temps_ms": 81.7319,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 1,
+            "temps_ms": 92.9058,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 2,
+            "temps_ms": 100.9071,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 3,
+            "temps_ms": 98.2697,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 4,
+            "temps_ms": 97.353,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 5,
+            "temps_ms": 100.016,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 6,
+            "temps_ms": 103.8698,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 7,
+            "temps_ms": 94.018,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 8,
+            "temps_ms": 102.6194,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 9,
+            "temps_ms": 96.8068,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 10,
+            "temps_ms": 189.0283,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 11,
+            "temps_ms": 22.1788,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 12,
+            "temps_ms": 90.0842,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 13,
+            "temps_ms": 100.6085,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 14,
+            "temps_ms": 102.0212,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 15,
+            "temps_ms": 95.7078,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 16,
+            "temps_ms": 100.2626,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 17,
+            "temps_ms": 92.905,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 18,
+            "temps_ms": 92.8848,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 19,
+            "temps_ms": 22.7788,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 20,
+            "temps_ms": 92.2659,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 21,
+            "temps_ms": 98.2262,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 22,
+            "temps_ms": 101.3693,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 23,
+            "temps_ms": 98.5382,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 24,
+            "temps_ms": 23.6278,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 25,
+            "temps_ms": 80.2944,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 26,
+            "temps_ms": 96.2571,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 27,
+            "temps_ms": 95.6973,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 28,
+            "temps_ms": 99.6461,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 29,
+            "temps_ms": 23.1945,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q5",
+            "repetition": 30,
+            "temps_ms": 76.0699,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 1,
+            "temps_ms": 0.5519,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 2,
+            "temps_ms": 0.5388,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 3,
+            "temps_ms": 0.6618,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 4,
+            "temps_ms": 0.733,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 5,
+            "temps_ms": 1.466,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 6,
+            "temps_ms": 0.8698,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 7,
+            "temps_ms": 0.4552,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 8,
+            "temps_ms": 0.5333,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 9,
+            "temps_ms": 0.4157,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 10,
+            "temps_ms": 0.3886,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 11,
+            "temps_ms": 0.4385,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 12,
+            "temps_ms": 0.4051,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 13,
+            "temps_ms": 0.4147,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 14,
+            "temps_ms": 0.4295,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 15,
+            "temps_ms": 0.4286,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 16,
+            "temps_ms": 0.5021,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 17,
+            "temps_ms": 0.605,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 18,
+            "temps_ms": 0.5149,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 19,
+            "temps_ms": 0.5114,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 20,
+            "temps_ms": 0.4489,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 21,
+            "temps_ms": 0.4134,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 22,
+            "temps_ms": 0.3662,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 23,
+            "temps_ms": 0.3492,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 24,
+            "temps_ms": 0.3549,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 25,
+            "temps_ms": 0.3526,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 26,
+            "temps_ms": 0.3453,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 27,
+            "temps_ms": 0.3787,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 28,
+            "temps_ms": 0.4003,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 29,
+            "temps_ms": 0.3383,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 1,
+            "requete": "Q6",
+            "repetition": 30,
+            "temps_ms": 0.3618,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 1,
+            "temps_ms": 1.4368,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 2,
+            "temps_ms": 2.6109,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 3,
+            "temps_ms": 1.2634,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 4,
+            "temps_ms": 1.2773,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 5,
+            "temps_ms": 1.2141,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 6,
+            "temps_ms": 0.9943,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 7,
+            "temps_ms": 0.9418,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 8,
+            "temps_ms": 0.9572,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 9,
+            "temps_ms": 0.9396,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 10,
+            "temps_ms": 0.9623,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 11,
+            "temps_ms": 1.3454,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 12,
+            "temps_ms": 1.3463,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 13,
+            "temps_ms": 1.0016,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 14,
+            "temps_ms": 1.0683,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 15,
+            "temps_ms": 2.6063,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 16,
+            "temps_ms": 1.5271,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 17,
+            "temps_ms": 1.1416,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 18,
+            "temps_ms": 1.3585,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 19,
+            "temps_ms": 1.0035,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 20,
+            "temps_ms": 1.1216,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 21,
+            "temps_ms": 1.423,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 22,
+            "temps_ms": 1.2233,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 23,
+            "temps_ms": 1.1592,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 24,
+            "temps_ms": 1.0676,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 25,
+            "temps_ms": 1.0622,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 26,
+            "temps_ms": 1.0341,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 27,
+            "temps_ms": 1.4234,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 28,
+            "temps_ms": 2.4552,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 29,
+            "temps_ms": 1.2169,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q1",
+            "repetition": 30,
+            "temps_ms": 1.0634,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 1,
+            "temps_ms": 9.7671,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 2,
+            "temps_ms": 7.0118,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 3,
+            "temps_ms": 11.2316,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 4,
+            "temps_ms": 7.2351,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 5,
+            "temps_ms": 8.1776,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 6,
+            "temps_ms": 6.591,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 7,
+            "temps_ms": 71.0046,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 8,
+            "temps_ms": 9.1888,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 9,
+            "temps_ms": 7.2136,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 10,
+            "temps_ms": 7.6092,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 11,
+            "temps_ms": 6.35,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 12,
+            "temps_ms": 6.7384,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 13,
+            "temps_ms": 61.207,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 14,
+            "temps_ms": 7.1793,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 15,
+            "temps_ms": 7.0525,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 16,
+            "temps_ms": 7.0591,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 17,
+            "temps_ms": 7.7637,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 18,
+            "temps_ms": 6.7942,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 19,
+            "temps_ms": 64.0457,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 20,
+            "temps_ms": 7.163,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 21,
+            "temps_ms": 7.4268,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 22,
+            "temps_ms": 10.1183,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 23,
+            "temps_ms": 6.4064,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 24,
+            "temps_ms": 70.1718,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 25,
+            "temps_ms": 7.5413,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 26,
+            "temps_ms": 7.2091,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 27,
+            "temps_ms": 6.4921,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 28,
+            "temps_ms": 6.6302,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 29,
+            "temps_ms": 70.8144,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q2",
+            "repetition": 30,
+            "temps_ms": 7.3368,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 1,
+            "temps_ms": 86.3832,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 2,
+            "temps_ms": 93.9636,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 3,
+            "temps_ms": 15.1347,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 4,
+            "temps_ms": 16.4048,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 5,
+            "temps_ms": 77.6349,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 6,
+            "temps_ms": 91.7258,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 7,
+            "temps_ms": 17.5377,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 8,
+            "temps_ms": 89.2305,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 9,
+            "temps_ms": 97.2311,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 10,
+            "temps_ms": 19.5765,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 11,
+            "temps_ms": 87.1666,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 12,
+            "temps_ms": 93.7341,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 13,
+            "temps_ms": 17.709,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 14,
+            "temps_ms": 82.9407,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 15,
+            "temps_ms": 92.9241,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 16,
+            "temps_ms": 15.7876,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 17,
+            "temps_ms": 91.885,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 18,
+            "temps_ms": 15.7783,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 19,
+            "temps_ms": 83.2226,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 20,
+            "temps_ms": 16.6461,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 21,
+            "temps_ms": 16.2881,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 22,
+            "temps_ms": 65.1387,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 23,
+            "temps_ms": 16.7128,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 24,
+            "temps_ms": 17.8752,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 25,
+            "temps_ms": 68.1409,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 26,
+            "temps_ms": 15.7027,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 27,
+            "temps_ms": 15.5728,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 28,
+            "temps_ms": 68.1287,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 29,
+            "temps_ms": 15.642,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q3",
+            "repetition": 30,
+            "temps_ms": 15.3466,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 1,
+            "temps_ms": 7.8962,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 2,
+            "temps_ms": 87.508,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 3,
+            "temps_ms": 9.3494,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 4,
+            "temps_ms": 92.7972,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 5,
+            "temps_ms": 9.972,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 6,
+            "temps_ms": 86.9429,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 7,
+            "temps_ms": 9.3488,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 8,
+            "temps_ms": 5.1678,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 9,
+            "temps_ms": 85.6029,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 10,
+            "temps_ms": 6.7952,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 11,
+            "temps_ms": 7.7871,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 12,
+            "temps_ms": 89.807,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 13,
+            "temps_ms": 4.454,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 14,
+            "temps_ms": 5.0422,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 15,
+            "temps_ms": 87.4342,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 16,
+            "temps_ms": 5.4569,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 17,
+            "temps_ms": 4.8867,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 18,
+            "temps_ms": 4.3491,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 19,
+            "temps_ms": 4.6842,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 20,
+            "temps_ms": 78.8211,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 21,
+            "temps_ms": 4.4965,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 22,
+            "temps_ms": 4.5645,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 23,
+            "temps_ms": 5.2689,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 24,
+            "temps_ms": 4.1057,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 25,
+            "temps_ms": 5.0323,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 26,
+            "temps_ms": 5.4487,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 27,
+            "temps_ms": 6.596,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 28,
+            "temps_ms": 66.3256,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 29,
+            "temps_ms": 5.6599,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q4",
+            "repetition": 30,
+            "temps_ms": 4.4067,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 1,
+            "temps_ms": 78.9201,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 2,
+            "temps_ms": 23.5684,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 3,
+            "temps_ms": 23.8715,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 4,
+            "temps_ms": 49.3927,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 5,
+            "temps_ms": 20.5426,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 6,
+            "temps_ms": 20.9608,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 7,
+            "temps_ms": 20.6433,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 8,
+            "temps_ms": 37.7633,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 9,
+            "temps_ms": 22.3139,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 10,
+            "temps_ms": 21.9705,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 11,
+            "temps_ms": 55.3039,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 12,
+            "temps_ms": 22.6457,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 13,
+            "temps_ms": 24.0553,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 14,
+            "temps_ms": 23.7502,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 15,
+            "temps_ms": 34.2916,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 16,
+            "temps_ms": 25.7908,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 17,
+            "temps_ms": 23.7537,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 18,
+            "temps_ms": 24.2086,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 19,
+            "temps_ms": 27.0998,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 20,
+            "temps_ms": 22.8813,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 21,
+            "temps_ms": 23.5037,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 22,
+            "temps_ms": 51.2579,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 23,
+            "temps_ms": 22.7327,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 24,
+            "temps_ms": 21.7578,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 25,
+            "temps_ms": 53.7256,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 26,
+            "temps_ms": 24.944,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 27,
+            "temps_ms": 26.8964,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 28,
+            "temps_ms": 53.7844,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 29,
+            "temps_ms": 22.1775,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q5",
+            "repetition": 30,
+            "temps_ms": 22.3161,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 1,
+            "temps_ms": 0.7284,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 2,
+            "temps_ms": 0.7233,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 3,
+            "temps_ms": 1.4202,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 4,
+            "temps_ms": 0.6925,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 5,
+            "temps_ms": 0.5212,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 6,
+            "temps_ms": 0.4699,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 7,
+            "temps_ms": 0.4587,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 8,
+            "temps_ms": 0.4489,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 9,
+            "temps_ms": 0.4264,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 10,
+            "temps_ms": 0.6503,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 11,
+            "temps_ms": 0.625,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 12,
+            "temps_ms": 0.6489,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 13,
+            "temps_ms": 0.6572,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 14,
+            "temps_ms": 0.5686,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 15,
+            "temps_ms": 0.7278,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 16,
+            "temps_ms": 0.4752,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 17,
+            "temps_ms": 0.4253,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 18,
+            "temps_ms": 0.4063,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 19,
+            "temps_ms": 0.3538,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 20,
+            "temps_ms": 0.3397,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 21,
+            "temps_ms": 0.335,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 22,
+            "temps_ms": 0.3009,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 23,
+            "temps_ms": 0.3051,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 24,
+            "temps_ms": 0.2969,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 25,
+            "temps_ms": 0.3004,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 26,
+            "temps_ms": 0.2948,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 27,
+            "temps_ms": 0.2977,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 28,
+            "temps_ms": 0.2894,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 29,
+            "temps_ms": 0.2902,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 2,
+            "requete": "Q6",
+            "repetition": 30,
+            "temps_ms": 0.2968,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 1,
+            "temps_ms": 1.4809,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 2,
+            "temps_ms": 2.4431,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 3,
+            "temps_ms": 1.2427,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 4,
+            "temps_ms": 0.9756,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 5,
+            "temps_ms": 1.0261,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 6,
+            "temps_ms": 1.1851,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 7,
+            "temps_ms": 1.0371,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 8,
+            "temps_ms": 0.917,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 9,
+            "temps_ms": 0.8674,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 10,
+            "temps_ms": 0.8481,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 11,
+            "temps_ms": 0.9806,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 12,
+            "temps_ms": 1.298,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 13,
+            "temps_ms": 1.2571,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 14,
+            "temps_ms": 1.2215,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 15,
+            "temps_ms": 1.2589,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 16,
+            "temps_ms": 2.8027,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 17,
+            "temps_ms": 1.4463,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 18,
+            "temps_ms": 1.3061,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 19,
+            "temps_ms": 1.2074,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 20,
+            "temps_ms": 0.9883,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 21,
+            "temps_ms": 0.9642,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 22,
+            "temps_ms": 0.8949,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 23,
+            "temps_ms": 1.0763,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 24,
+            "temps_ms": 0.9659,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 25,
+            "temps_ms": 0.9307,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 26,
+            "temps_ms": 0.8319,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 27,
+            "temps_ms": 0.8684,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 28,
+            "temps_ms": 0.8705,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 29,
+            "temps_ms": 0.8574,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q1",
+            "repetition": 30,
+            "temps_ms": 2.157,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 1,
+            "temps_ms": 5.7611,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 2,
+            "temps_ms": 6.8458,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 3,
+            "temps_ms": 6.4571,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 4,
+            "temps_ms": 54.7414,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 5,
+            "temps_ms": 9.3998,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 6,
+            "temps_ms": 6.7605,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 7,
+            "temps_ms": 8.4126,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 8,
+            "temps_ms": 77.7553,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 9,
+            "temps_ms": 8.6839,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 10,
+            "temps_ms": 7.4433,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 11,
+            "temps_ms": 7.026,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 12,
+            "temps_ms": 6.8991,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 13,
+            "temps_ms": 6.1608,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 14,
+            "temps_ms": 59.2726,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 15,
+            "temps_ms": 7.2785,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 16,
+            "temps_ms": 5.8702,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 17,
+            "temps_ms": 5.8631,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 18,
+            "temps_ms": 6.8944,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 19,
+            "temps_ms": 5.8636,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 20,
+            "temps_ms": 5.8031,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 21,
+            "temps_ms": 6.1663,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 22,
+            "temps_ms": 5.9705,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 23,
+            "temps_ms": 51.5033,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 24,
+            "temps_ms": 6.9363,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 25,
+            "temps_ms": 5.9328,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 26,
+            "temps_ms": 5.7642,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 27,
+            "temps_ms": 7.4633,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 28,
+            "temps_ms": 5.7711,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 29,
+            "temps_ms": 7.0623,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q2",
+            "repetition": 30,
+            "temps_ms": 5.4857,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 1,
+            "temps_ms": 51.805,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 2,
+            "temps_ms": 17.7387,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 3,
+            "temps_ms": 19.7035,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 4,
+            "temps_ms": 63.6738,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 5,
+            "temps_ms": 20.0015,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 6,
+            "temps_ms": 70.3679,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 7,
+            "temps_ms": 15.5514,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 8,
+            "temps_ms": 15.8896,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 9,
+            "temps_ms": 16.5997,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 10,
+            "temps_ms": 16.8738,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 11,
+            "temps_ms": 45.1787,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 12,
+            "temps_ms": 17.3387,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 13,
+            "temps_ms": 82.4767,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 14,
+            "temps_ms": 15.6187,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 15,
+            "temps_ms": 84.0027,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 16,
+            "temps_ms": 16.6347,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 17,
+            "temps_ms": 17.0668,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 18,
+            "temps_ms": 15.5006,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 19,
+            "temps_ms": 16.2729,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 20,
+            "temps_ms": 32.2824,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 21,
+            "temps_ms": 30.5485,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 22,
+            "temps_ms": 14.5328,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 23,
+            "temps_ms": 55.7424,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 24,
+            "temps_ms": 14.4628,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 25,
+            "temps_ms": 14.9485,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 26,
+            "temps_ms": 15.7648,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 27,
+            "temps_ms": 61.0899,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 28,
+            "temps_ms": 86.1525,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 29,
+            "temps_ms": 15.2706,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q3",
+            "repetition": 30,
+            "temps_ms": 17.3438,
+            "nombre_resultats": 304
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 1,
+            "temps_ms": 6.0602,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 2,
+            "temps_ms": 4.4564,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 3,
+            "temps_ms": 47.5328,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 4,
+            "temps_ms": 4.8265,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 5,
+            "temps_ms": 4.0715,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 6,
+            "temps_ms": 7.2437,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 7,
+            "temps_ms": 4.4682,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 8,
+            "temps_ms": 81.4538,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 9,
+            "temps_ms": 5.8058,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 10,
+            "temps_ms": 6.3226,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 11,
+            "temps_ms": 4.6271,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 12,
+            "temps_ms": 82.0507,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 13,
+            "temps_ms": 5.4289,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 14,
+            "temps_ms": 6.4794,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 15,
+            "temps_ms": 4.5098,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 16,
+            "temps_ms": 4.5674,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 17,
+            "temps_ms": 4.5289,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 18,
+            "temps_ms": 71.3666,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 19,
+            "temps_ms": 3.9434,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 20,
+            "temps_ms": 5.5034,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 21,
+            "temps_ms": 6.0129,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 22,
+            "temps_ms": 4.663,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 23,
+            "temps_ms": 4.3064,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 24,
+            "temps_ms": 4.3962,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 25,
+            "temps_ms": 4.7821,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 26,
+            "temps_ms": 3.8955,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 27,
+            "temps_ms": 65.1996,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 28,
+            "temps_ms": 4.625,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 29,
+            "temps_ms": 4.2239,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q4",
+            "repetition": 30,
+            "temps_ms": 5.9703,
+            "nombre_resultats": 2
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 1,
+            "temps_ms": 22.7517,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 2,
+            "temps_ms": 56.9509,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 3,
+            "temps_ms": 92.6867,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 4,
+            "temps_ms": 24.9639,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 5,
+            "temps_ms": 84.265,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 6,
+            "temps_ms": 21.3791,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 7,
+            "temps_ms": 81.3426,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 8,
+            "temps_ms": 21.8867,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 9,
+            "temps_ms": 22.0386,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 10,
+            "temps_ms": 52.037,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 11,
+            "temps_ms": 22.5644,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 12,
+            "temps_ms": 21.1266,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 13,
+            "temps_ms": 22.186,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 14,
+            "temps_ms": 29.235,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 15,
+            "temps_ms": 20.7107,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 16,
+            "temps_ms": 20.5583,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 17,
+            "temps_ms": 20.3944,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 18,
+            "temps_ms": 20.376,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 19,
+            "temps_ms": 20.6223,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 20,
+            "temps_ms": 21.4347,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 21,
+            "temps_ms": 19.9697,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 22,
+            "temps_ms": 22.4267,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 23,
+            "temps_ms": 39.0629,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 24,
+            "temps_ms": 103.1787,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 25,
+            "temps_ms": 98.2181,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 26,
+            "temps_ms": 21.1563,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 27,
+            "temps_ms": 79.745,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 28,
+            "temps_ms": 94.8209,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 29,
+            "temps_ms": 21.2616,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q5",
+            "repetition": 30,
+            "temps_ms": 80.2768,
+            "nombre_resultats": 519
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 1,
+            "temps_ms": 1.1243,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 2,
+            "temps_ms": 0.4972,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 3,
+            "temps_ms": 0.4534,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 4,
+            "temps_ms": 0.5579,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 5,
+            "temps_ms": 0.5295,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 6,
+            "temps_ms": 0.4739,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 7,
+            "temps_ms": 0.4127,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 8,
+            "temps_ms": 0.4413,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 9,
+            "temps_ms": 0.3787,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 10,
+            "temps_ms": 0.3707,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 11,
+            "temps_ms": 0.4039,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 12,
+            "temps_ms": 0.4347,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 13,
+            "temps_ms": 0.449,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 14,
+            "temps_ms": 0.4028,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 15,
+            "temps_ms": 0.3891,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 16,
+            "temps_ms": 0.3895,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 17,
+            "temps_ms": 0.3639,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 18,
+            "temps_ms": 0.3586,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 19,
+            "temps_ms": 0.3882,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 20,
+            "temps_ms": 0.3972,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 21,
+            "temps_ms": 0.3821,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 22,
+            "temps_ms": 0.36,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 23,
+            "temps_ms": 0.4125,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 24,
+            "temps_ms": 0.4293,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 25,
+            "temps_ms": 0.3775,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 26,
+            "temps_ms": 0.3463,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 27,
+            "temps_ms": 0.3569,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 28,
+            "temps_ms": 0.355,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 29,
+            "temps_ms": 0.3456,
+            "nombre_resultats": 1
+        },
+        {
+            "architecture": "B",
+            "serie": 3,
+            "requete": "Q6",
+            "repetition": 30,
+            "temps_ms": 0.3647,
+            "nombre_resultats": 1
+        }
+    ],
+    "statistiques": [
+        {
+            "architecture": "B",
+            "requete": "Q1",
+            "nombre_mesures": 90,
+            "moyenne_ms": 1.4510122222222221,
+            "mediane_ms": 1.30205,
+            "ecart_type_ms": 0.555797808363368,
+            "minimum_ms": 0.8319,
+            "maximum_ms": 3.2129,
+            "p95_ms": 2.60883
+        },
+        {
+            "architecture": "B",
+            "requete": "Q2",
+            "nombre_mesures": 90,
+            "moyenne_ms": 22.742072222222223,
+            "mediane_ms": 8.2951,
+            "ecart_type_ms": 28.56501822324228,
+            "minimum_ms": 5.4857,
+            "maximum_ms": 95.4951,
+            "p95_ms": 82.41528
+        },
+        {
+            "architecture": "B",
+            "requete": "Q3",
+            "nombre_mesures": 90,
+            "moyenne_ms": 61.05925666666667,
+            "mediane_ms": 68.1348,
+            "ecart_type_ms": 41.9459424857383,
+            "minimum_ms": 14.4628,
+            "maximum_ms": 190.6869,
+            "p95_ms": 105.11726999999999
+        },
+        {
+            "architecture": "B",
+            "requete": "Q4",
+            "nombre_mesures": 90,
+            "moyenne_ms": 24.12656888888889,
+            "mediane_ms": 5.6775,
+            "ecart_type_ms": 32.96104597857474,
+            "minimum_ms": 3.8955,
+            "maximum_ms": 92.7972,
+            "p95_ms": 87.47479
+        },
+        {
+            "architecture": "B",
+            "requete": "Q5",
+            "nombre_mesures": 90,
+            "moyenne_ms": 54.29848555555556,
+            "mediane_ms": 31.7633,
+            "ecart_type_ms": 36.667945248155085,
+            "minimum_ms": 19.9697,
+            "maximum_ms": 189.0283,
+            "p95_ms": 101.727845
+        },
+        {
+            "architecture": "B",
+            "requete": "Q6",
+            "nombre_mesures": 90,
+            "moyenne_ms": 0.47438555555555556,
+            "mediane_ms": 0.41405000000000003,
+            "ecart_type_ms": 0.2029491747749242,
+            "minimum_ms": 0.2894,
+            "maximum_ms": 1.466,
+            "p95_ms": 0.73093
+        }
+    ]
+}
