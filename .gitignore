@@ -18,3 +18,23 @@ data/redis/
 
 # Résultats temporaires
 *.tmp
+
+# Local secrets
+.env.*
+!.env.example
+
+# Local backups and intermediate results
+results/audit_*/
+results/audit_*.zip
+results/benchmark/
+results/*.zip
+
+# Old scripts
+scripts/*_ancien.py
+
+# Accidental local files
+/26.3
+/arborescence.txt
+/criptspolyglotqueries_b.py
+
+/results/validation_finale_*/

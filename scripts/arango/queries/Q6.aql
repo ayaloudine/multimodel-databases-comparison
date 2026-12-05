@@ -1,0 +1,9 @@
+FOR s IN sessions
+    FILTER s._key == @token
+    RETURN {
+        etudiant_id: s.etudiant_id,
+        appareil: s.appareil,
+        ip: s.ip,
+        cree_le: s.cree_le,
+        expire_le: s.expire_le
+    }

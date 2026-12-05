@@ -1,0 +1,11 @@
+FOR e IN etudiants
+    FILTER e._key == @etudiant_id
+    RETURN {
+        id: e.id,
+        nom: e.nom,
+        prenom: e.prenom,
+        email: e.email,
+        date_naissance: e.date_naissance,
+        ville: e.ville,
+        annee_inscription: e.annee_inscription
+    }

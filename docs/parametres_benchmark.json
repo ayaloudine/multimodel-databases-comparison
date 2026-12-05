@@ -1,0 +1,44 @@
+
+{
+  "projet": "Comparaison de bases de donnees multimodeles",
+  "dataset": {
+    "seed": 42,
+    "etudiants": 1000,
+    "professeurs": 50,
+    "formations": 10,
+    "inscriptions": 3003,
+    "enseigne": 73,
+    "sessions": 1000
+  },
+  "parametres": {
+    "Q1": {
+      "description": "Recherche d'un etudiant par identifiant",
+      "etudiant_id": "E000001"
+    },
+    "Q2": {
+      "description": "Profil et formations d'un etudiant",
+      "etudiant_id": "E000001"
+    },
+    "Q3": {
+      "description": "Recherche des etudiants d'une formation",
+      "formation_id": "F001"
+    },
+    "Q4": {
+      "description": "Recherche des formations d'un professeur",
+      "professeur_id": "P0004"
+    },
+    "Q5": {
+      "description": "Recherche des etudiants d'un professeur",
+      "professeur_id": "P0004"
+    },
+    "Q6": {
+      "description": "Recherche d'une session par token",
+      "token": "af8f8cf0451a9ec71cdde8ca7bfeadd1"
+    }
+  },
+  "benchmark": {
+    "warmup": 1,
+    "repetitions_par_serie": 30,
+    "nombre_series": 3
+  }
+}

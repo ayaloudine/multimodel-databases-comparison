@@ -1,0 +1,2 @@
+﻿architecture,conteneur,nombre_echantillons,cpu_moyen_pourcent,cpu_median_pourcent,cpu_min_pourcent,cpu_max_pourcent,cpu_ecart_type_pourcent,ram_moyenne_mib,ram_mediane_mib,ram_min_mib,ram_max_mib,ram_ecart_type_mib
+B,TOTAL,60,30.935698558074527,30.673148898365312,20.204047510278667,39.472248140635564,5.879722039615541,727.6813151041666,726.232421875,709.88671875,749.21875,8.730284012226239

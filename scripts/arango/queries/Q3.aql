@@ -1,0 +1,17 @@
+LET formation = FIRST(
+    FOR f IN formations
+        FILTER f._key == @formation_id
+        RETURN f
+)
+
+FILTER formation != null
+
+FOR etudiant, inscription IN 1..1 INBOUND formation inscrit_a
+    SORT etudiant.id ASC, inscription.date_inscription ASC, inscription.statut ASC
+    RETURN {
+        etudiant_id: etudiant.id,
+        nom: etudiant.nom,
+        prenom: etudiant.prenom,
+        date_inscription: inscription.date_inscription,
+        statut: inscription.statut
+    }

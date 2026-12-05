@@ -1,0 +1,326 @@
+{
+    "date_execution": "2026-12-05T21:37:24.247702+00:00",
+    "methode": {
+        "type": "Analyse statique",
+        "perimetre": "Chargement, requetes, exportation",
+        "lignes_code": "Lignes physiques contenant du code, hors commentaires seuls et docstrings Python",
+        "exclusions": [
+            "Tests",
+            "Anciens scripts de requetes",
+            "Caches Python",
+            "Benchmarks communs",
+            "Validation commune",
+            "Generation des graphiques"
+        ],
+        "limites": [
+            "Le nombre de lignes depend du style",
+            "Python et AQL ne sont pas equivalents",
+            "Les requetes integrees dans Python sont comptees dans le code Python",
+            "Les fonctions et classes concernent uniquement Python"
+        ]
+    },
+    "dependances_sgbd": {
+        "A": [
+            "arango"
+        ],
+        "B": [
+            "pymongo",
+            "neo4j",
+            "redis"
+        ]
+    },
+    "fichiers": [
+        {
+            "architecture": "A",
+            "categorie": "chargement",
+            "fichier": "scripts/arango/load_arango.py",
+            "langage": "Python",
+            "lignes_totales": 356,
+            "lignes_vides": 103,
+            "lignes_code": 207,
+            "lignes_commentaires": 46,
+            "lignes_docstrings": 0,
+            "fonctions_python": 5,
+            "classes_python": 0,
+            "taille_octets": 8782,
+            "imports": [
+                "arango",
+                "dotenv",
+                "json",
+                "os",
+                "pathlib"
+            ]
+        },
+        {
+            "architecture": "A",
+            "categorie": "requetes",
+            "fichier": "scripts/arango/queries_a.py",
+            "langage": "Python",
+            "lignes_totales": 93,
+            "lignes_vides": 30,
+            "lignes_code": 57,
+            "lignes_commentaires": 2,
+            "lignes_docstrings": 4,
+            "fonctions_python": 4,
+            "classes_python": 1,
+            "taille_octets": 2058,
+            "imports": [
+                "arango",
+                "dotenv",
+                "json",
+                "os",
+                "pathlib"
+            ]
+        },
+        {
+            "architecture": "A",
+            "categorie": "requetes",
+            "fichier": "scripts/arango/queries/Q1.aql",
+            "langage": "AQL",
+            "lignes_totales": 11,
+            "lignes_vides": 0,
+            "lignes_code": 11,
+            "lignes_commentaires": 0,
+            "lignes_docstrings": 0,
+            "fonctions_python": 0,
+            "classes_python": 0,
+            "taille_octets": 282,
+            "imports": []
+        },
+        {
+            "architecture": "A",
+            "categorie": "requetes",
+            "fichier": "scripts/arango/queries/Q2.aql",
+            "langage": "AQL",
+            "lignes_totales": 33,
+            "lignes_vides": 3,
+            "lignes_code": 30,
+            "lignes_commentaires": 0,
+            "lignes_docstrings": 0,
+            "fonctions_python": 0,
+            "classes_python": 0,
+            "taille_octets": 939,
+            "imports": []
+        },
+        {
+            "architecture": "A",
+            "categorie": "requetes",
+            "fichier": "scripts/arango/queries/Q3.aql",
+            "langage": "AQL",
+            "lignes_totales": 17,
+            "lignes_vides": 2,
+            "lignes_code": 15,
+            "lignes_commentaires": 0,
+            "lignes_docstrings": 0,
+            "fonctions_python": 0,
+            "classes_python": 0,
+            "taille_octets": 496,
+            "imports": []
+        },
+        {
+            "architecture": "A",
+            "categorie": "requetes",
+            "fichier": "scripts/arango/queries/Q4.aql",
+            "langage": "AQL",
+            "lignes_totales": 16,
+            "lignes_vides": 2,
+            "lignes_code": 14,
+            "lignes_commentaires": 0,
+            "lignes_docstrings": 0,
+            "fonctions_python": 0,
+            "classes_python": 0,
+            "taille_octets": 395,
+            "imports": []
+        },
+        {
+            "architecture": "A",
+            "categorie": "requetes",
+            "fichier": "scripts/arango/queries/Q5.aql",
+            "langage": "AQL",
+            "lignes_totales": 21,
+            "lignes_vides": 3,
+            "lignes_code": 18,
+            "lignes_commentaires": 0,
+            "lignes_docstrings": 0,
+            "fonctions_python": 0,
+            "classes_python": 0,
+            "taille_octets": 524,
+            "imports": []
+        },
+        {
+            "architecture": "A",
+            "categorie": "requetes",
+            "fichier": "scripts/arango/queries/Q6.aql",
+            "langage": "AQL",
+            "lignes_totales": 9,
+            "lignes_vides": 0,
+            "lignes_code": 9,
+            "lignes_commentaires": 0,
+            "lignes_docstrings": 0,
+            "fonctions_python": 0,
+            "classes_python": 0,
+            "taille_octets": 215,
+            "imports": []
+        },
+        {
+            "architecture": "A",
+            "categorie": "exportation",
+            "fichier": "scripts/arango/export_resultats_A.py",
+            "langage": "Python",
+            "lignes_totales": 93,
+            "lignes_vides": 30,
+            "lignes_code": 59,
+            "lignes_commentaires": 0,
+            "lignes_docstrings": 4,
+            "fonctions_python": 2,
+            "classes_python": 0,
+            "taille_octets": 1975,
+            "imports": [
+                "json",
+                "pathlib",
+                "queries_a",
+                "sys"
+            ]
+        },
+        {
+            "architecture": "B",
+            "categorie": "chargement",
+            "fichier": "scripts/polyglot/import_mongodb.py",
+            "langage": "Python",
+            "lignes_totales": 91,
+            "lignes_vides": 23,
+            "lignes_code": 65,
+            "lignes_commentaires": 3,
+            "lignes_docstrings": 0,
+            "fonctions_python": 2,
+            "classes_python": 0,
+            "taille_octets": 2368,
+            "imports": [
+                "json",
+                "pathlib",
+                "pymongo"
+            ]
+        },
+        {
+            "architecture": "B",
+            "categorie": "chargement",
+            "fichier": "scripts/polyglot/import_neo4j.py",
+            "langage": "Python",
+            "lignes_totales": 174,
+            "lignes_vides": 42,
+            "lignes_code": 132,
+            "lignes_commentaires": 0,
+            "lignes_docstrings": 0,
+            "fonctions_python": 5,
+            "classes_python": 0,
+            "taille_octets": 4281,
+            "imports": [
+                "dotenv",
+                "json",
+                "neo4j",
+                "os",
+                "pathlib"
+            ]
+        },
+        {
+            "architecture": "B",
+            "categorie": "chargement",
+            "fichier": "scripts/polyglot/import_redis.py",
+            "langage": "Python",
+            "lignes_totales": 47,
+            "lignes_vides": 9,
+            "lignes_code": 38,
+            "lignes_commentaires": 0,
+            "lignes_docstrings": 0,
+            "fonctions_python": 2,
+            "classes_python": 0,
+            "taille_octets": 1435,
+            "imports": [
+                "json",
+                "pathlib",
+                "redis"
+            ]
+        },
+        {
+            "architecture": "B",
+            "categorie": "requetes",
+            "fichier": "scripts/polyglot/queries_b.py",
+            "langage": "Python",
+            "lignes_totales": 337,
+            "lignes_vides": 88,
+            "lignes_code": 216,
+            "lignes_commentaires": 34,
+            "lignes_docstrings": 8,
+            "fonctions_python": 11,
+            "classes_python": 1,
+            "taille_octets": 8767,
+            "imports": [
+                "dotenv",
+                "json",
+                "neo4j",
+                "os",
+                "pathlib",
+                "pymongo",
+                "redis"
+            ]
+        },
+        {
+            "architecture": "B",
+            "categorie": "exportation",
+            "fichier": "scripts/polyglot/export_resultats_B.py",
+            "langage": "Python",
+            "lignes_totales": 81,
+            "lignes_vides": 15,
+            "lignes_code": 53,
+            "lignes_commentaires": 1,
+            "lignes_docstrings": 14,
+            "fonctions_python": 2,
+            "classes_python": 0,
+            "taille_octets": 2655,
+            "imports": [
+                "json",
+                "pathlib",
+                "queries_b",
+                "sys"
+            ]
+        }
+    ],
+    "synthese": [
+        {
+            "architecture": "A",
+            "nombre_sgbd": 1,
+            "nombre_conteneurs": 1,
+            "nombre_pilotes_sgbd": 1,
+            "nombre_fichiers": 9,
+            "fichiers_python": 3,
+            "fichiers_aql": 6,
+            "lignes_totales": 649,
+            "lignes_code": 420,
+            "lignes_commentaires": 48,
+            "lignes_docstrings": 8,
+            "fonctions_python": 11,
+            "classes_python": 1,
+            "lignes_code_chargement": 207,
+            "lignes_code_requetes": 154,
+            "lignes_code_exportation": 59
+        },
+        {
+            "architecture": "B",
+            "nombre_sgbd": 3,
+            "nombre_conteneurs": 3,
+            "nombre_pilotes_sgbd": 3,
+            "nombre_fichiers": 5,
+            "fichiers_python": 5,
+            "fichiers_aql": 0,
+            "lignes_totales": 730,
+            "lignes_code": 504,
+            "lignes_commentaires": 38,
+            "lignes_docstrings": 22,
+            "fonctions_python": 22,
+            "classes_python": 1,
+            "lignes_code_chargement": 235,
+            "lignes_code_requetes": 216,
+            "lignes_code_exportation": 53
+        }
+    ]
+}
