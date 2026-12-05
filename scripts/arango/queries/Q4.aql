@@ -1,4 +1,3 @@
-
 LET professeur = FIRST(
     FOR p IN professeurs
         FILTER p.id == @professeur_id
@@ -8,8 +7,9 @@ LET professeur = FIRST(
 FILTER professeur != null
 
 FOR formation IN 1..1 OUTBOUND professeur enseigne
+    SORT formation.id ASC
     RETURN {
-        id: formation.id,
+        formation_id: formation.id,
         nom: formation.nom,
         niveau: formation.niveau,
         duree_semestres: formation.duree_semestres
