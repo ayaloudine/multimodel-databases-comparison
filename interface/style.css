@@ -1,0 +1,638 @@
+
+/* =====================================================
+   MULTIDB NEXUS
+   NEXUS PRO - FUTURISTIC RESEARCH PLATFORM
+   ===================================================== */
+
+
+/* 01. DESIGN SYSTEM */
+
+:root {
+    --nx-bg: #080d17;
+    --nx-sidebar: #0c1422;
+    --nx-panel: #111c2d;
+    --nx-border: #293b50;
+
+    --nx-cyan: #22d3ee;
+    --nx-cyan-light: #a5f3fc;
+    --nx-purple: #a78bfa;
+
+    --nx-text: #e8eef7;
+    --nx-muted: #94a3b8;
+
+    --nx-success: #34d399;
+    --nx-danger: #fb7185;
+
+    --nx-radius: 12px;
+    --nx-transition: 0.22s ease;
+}
+
+
+/* 02. GLOBAL BACKGROUND */
+
+.stApp {
+    background:
+        radial-gradient(
+            ellipse at 100% 0%,
+            rgba(99, 102, 241, 0.10),
+            transparent 42%
+        ),
+        radial-gradient(
+            ellipse at 0% 100%,
+            rgba(6, 182, 212, 0.06),
+            transparent 40%
+        ),
+        var(--nx-bg);
+
+    color: var(--nx-text);
+
+    font-family:
+        "Inter",
+        "Segoe UI",
+        sans-serif;
+}
+
+[data-testid="stAppViewContainer"] {
+    color: var(--nx-text);
+}
+
+
+/* 03. HEADER */
+
+[data-testid="stHeader"] {
+    background: rgba(8, 13, 23, 0.85);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+}
+
+h1 {
+    color: #f1f5f9 !important;
+    font-weight: 750 !important;
+    letter-spacing: -0.8px;
+}
+
+h2 {
+    color: #e2e8f0 !important;
+    font-weight: 650 !important;
+}
+
+h3 {
+    color: #cbd5e1 !important;
+    font-weight: 600 !important;
+}
+
+
+/* 04. SIDEBAR CONTAINER */
+
+[data-testid="stSidebar"] {
+    background:
+        radial-gradient(
+            ellipse at top left,
+            rgba(34, 211, 238, 0.09),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at bottom right,
+            rgba(139, 92, 246, 0.09),
+            transparent 45%
+        ),
+        linear-gradient(
+            165deg,
+            #142135,
+            #0c1422 55%,
+            #0b1020
+        ) !important;
+
+    border-right: 1px solid #293b50;
+
+    box-shadow:
+        5px 0 30px rgba(0, 0, 0, 0.22);
+}
+
+/* Sidebar width on desktop */
+
+@media screen and (min-width: 900px) {
+
+    [data-testid="stSidebar"][aria-expanded="true"] {
+        width: 310px !important;
+        min-width: 310px !important;
+        max-width: 310px !important;
+    }
+}
+
+[data-testid="stSidebarContent"] {
+    background: transparent !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {
+    gap: 0.8rem;
+}
+
+
+/* 05. SIDEBAR NEON ACCENT */
+
+[data-testid="stSidebar"]::after {
+    content: "";
+    position: absolute;
+
+    top: 0;
+    right: 0;
+
+    width: 1px;
+    height: 100%;
+
+    background: linear-gradient(
+        180deg,
+        transparent,
+        rgba(34, 211, 238, 0.8),
+        rgba(167, 139, 250, 0.55),
+        transparent
+    );
+
+    pointer-events: none;
+}
+
+
+/* 06. SIDEBAR TYPOGRAPHY */
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] li {
+    color: #e2e8f0 !important;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+[data-testid="stSidebar"] h1 {
+    font-size: 27px !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.5px;
+
+    color: #67e8f9 !important;
+
+    text-shadow:
+        0 0 20px rgba(34, 211, 238, 0.20);
+}
+
+[data-testid="stSidebar"] h2 {
+    font-size: 18px !important;
+    color: #e2e8f0 !important;
+}
+
+[data-testid="stSidebar"] h3 {
+    font-size: 15px !important;
+    color: #a5f3fc !important;
+    font-weight: 650 !important;
+}
+
+[data-testid="stSidebar"] small,
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {
+    color: #94a3b8 !important;
+    font-size: 12px !important;
+}
+
+
+/* 07. NAVIGATION LAYOUT */
+
+[data-testid="stSidebar"] [data-testid="stRadio"] {
+    width: 100%;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    width: 100%;
+    gap: 8px;
+    padding: 2px 0;
+}
+
+
+/* 08. NAVIGATION BUTTONS */
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: 100%;
+    min-height: 48px;
+
+    padding: 11px 13px;
+    margin: 0 !important;
+
+    background: linear-gradient(
+        125deg,
+        rgba(30, 41, 59, 0.80),
+        rgba(15, 23, 42, 0.70)
+    );
+
+    border: 1px solid rgba(148, 163, 184, 0.15);
+    border-radius: 10px;
+
+    overflow: hidden;
+    cursor: pointer;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.025);
+
+    transition:
+        background var(--nx-transition),
+        border-color var(--nx-transition),
+        box-shadow var(--nx-transition);
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label p {
+    margin: 0;
+    font-size: 14px !important;
+    font-weight: 500;
+    line-height: 1.4;
+
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+
+/* 09. NAVIGATION HOVER */
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background: linear-gradient(
+        100deg,
+        rgba(34, 211, 238, 0.10),
+        rgba(99, 102, 241, 0.08)
+    );
+
+    border-color: rgba(34, 211, 238, 0.55);
+
+    box-shadow:
+        0 0 15px rgba(34, 211, 238, 0.08);
+}
+
+
+/* 10. SUBTLE LIGHT SWEEP */
+
+[data-testid="stSidebar"] [role="radiogroup"] label::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: -120%;
+
+    width: 70%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.06),
+        transparent
+    );
+
+    transform: skewX(-18deg);
+    transition: left 0.6s ease;
+
+    pointer-events: none;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover::before {
+    left: 150%;
+}
+
+
+/* 11. ACTIVE NAVIGATION ITEM */
+
+[data-testid="stSidebar"] [role="radiogroup"]
+label:has(input:checked) {
+
+    background: linear-gradient(
+        100deg,
+        rgba(8, 145, 178, 0.24),
+        rgba(34, 211, 238, 0.06),
+        rgba(139, 92, 246, 0.08)
+    );
+
+    border: 1px solid rgba(34, 211, 238, 0.85);
+
+    box-shadow:
+        inset 3px 0 0 #22d3ee,
+        0 0 16px rgba(34, 211, 238, 0.12);
+}
+
+[data-testid="stSidebar"] [role="radiogroup"]
+label:has(input:checked) p {
+
+    color: #a5f3fc !important;
+    font-weight: 700 !important;
+}
+
+
+/* 12. KEYBOARD ACCESSIBILITY */
+
+[data-testid="stSidebar"] [role="radiogroup"]
+label:focus-within {
+
+    outline: 2px solid #67e8f9;
+    outline-offset: 2px;
+}
+
+
+/* 13. SIDEBAR DIVIDERS */
+
+[data-testid="stSidebar"] hr {
+    height: 1px;
+    border: none;
+
+    margin: 16px 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(34, 211, 238, 0.50),
+        rgba(139, 92, 246, 0.30),
+        transparent
+    );
+}
+
+
+/* 14. GLOBAL BUTTONS */
+
+.stButton button,
+.stDownloadButton button,
+.stFormSubmitButton button {
+
+    box-sizing: border-box;
+    min-height: 42px;
+
+    padding: 9px 18px;
+
+    background: linear-gradient(
+        120deg,
+        #14283c,
+        #172239
+    );
+
+    color: #e2e8f0 !important;
+
+    border: 1px solid rgba(34, 211, 238, 0.35);
+    border-radius: 9px;
+
+    font-weight: 600;
+    font-size: 14px;
+
+    white-space: normal;
+
+    transition:
+        background var(--nx-transition),
+        border-color var(--nx-transition),
+        box-shadow var(--nx-transition);
+}
+
+.stButton button:hover,
+.stDownloadButton button:hover,
+.stFormSubmitButton button:hover {
+
+    background: linear-gradient(
+        120deg,
+        #174052,
+        #242745
+    );
+
+    color: #a5f3fc !important;
+
+    border-color: #22d3ee;
+
+    box-shadow:
+        0 0 16px rgba(34, 211, 238, 0.13);
+}
+
+/* Primary action */
+
+button[data-testid="stBaseButton-primary"] {
+    background: linear-gradient(
+        120deg,
+        #0891b2,
+        #0e7490
+    ) !important;
+
+    color: #ffffff !important;
+    border-color: #22d3ee !important;
+}
+
+/* Sidebar buttons full width */
+
+[data-testid="stSidebar"] .stButton button,
+[data-testid="stSidebar"] .stDownloadButton button {
+    width: 100% !important;
+    min-height: 44px;
+}
+
+/* Disabled buttons */
+
+.stButton button:disabled,
+.stDownloadButton button:disabled,
+.stFormSubmitButton button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+
+/* 15. METRIC CARDS */
+
+[data-testid="stMetric"] {
+    position: relative;
+
+    background: linear-gradient(
+        145deg,
+        #142135,
+        #101a2b
+    );
+
+    border: 1px solid #293b50;
+    border-radius: 14px;
+
+    padding: 20px;
+    min-height: 115px;
+
+    box-shadow:
+        0 6px 20px rgba(0, 0, 0, 0.15);
+
+    transition:
+        border-color var(--nx-transition),
+        box-shadow var(--nx-transition);
+}
+
+[data-testid="stMetric"]:hover {
+    border-color: rgba(34, 211, 238, 0.5);
+
+    box-shadow:
+        0 5px 24px rgba(34, 211, 238, 0.06);
+}
+
+[data-testid="stMetricValue"] {
+    color: #67e8f9 !important;
+    font-weight: 750 !important;
+    font-variant-numeric: tabular-nums;
+}
+
+[data-testid="stMetricLabel"] p {
+    color: #b6c5d8 !important;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+
+/* 16. INPUT FIELDS */
+
+.stTextInput input,
+.stNumberInput input,
+.stTextArea textarea {
+    color: #e2e8f0 !important;
+    background: #0e1929 !important;
+}
+
+.stTextInput input::placeholder,
+.stTextArea textarea::placeholder {
+    color: #8494ab !important;
+}
+
+.stTextInput [data-baseweb="input"],
+.stNumberInput [data-baseweb="input"],
+.stTextArea [data-baseweb="textarea"],
+.stSelectbox [data-baseweb="select"] > div {
+
+    background: #0e1929 !important;
+    border-color: #293b50 !important;
+    border-radius: 9px !important;
+}
+
+.stTextInput [data-baseweb="input"]:focus-within,
+.stNumberInput [data-baseweb="input"]:focus-within,
+.stTextArea [data-baseweb="textarea"]:focus-within,
+.stSelectbox [data-baseweb="select"]:focus-within > div {
+
+    border-color: #22d3ee !important;
+
+    box-shadow:
+        0 0 0 2px rgba(34, 211, 238, 0.08);
+}
+
+
+/* 17. TABS */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    border-bottom: 1px solid #293b50;
+}
+
+.stTabs [data-baseweb="tab"] {
+    min-height: 44px;
+    padding: 10px 16px;
+    color: #a9b9cd;
+    border-radius: 8px 8px 0 0;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #67e8f9 !important;
+    background: rgba(34, 211, 238, 0.07);
+}
+
+.stTabs [data-baseweb="tab-highlight"] {
+    background: #22d3ee !important;
+}
+
+
+/* 18. EXPANDERS */
+
+[data-testid="stExpander"] details {
+    background: #101b2c;
+    border: 1px solid #293b50;
+    border-radius: 10px;
+}
+
+[data-testid="stExpander"] summary:hover {
+    color: #67e8f9;
+}
+
+
+/* 19. DATA TABLES */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #293b50;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+/* 20. CODE AND JSON */
+
+[data-testid="stCodeBlock"] {
+    border: 1px solid #293b50;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+/* 21. SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0c1422;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #33465e;
+    border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #22d3ee;
+}
+
+
+/* 22. RESPONSIVE DESIGN */
+
+@media screen and (max-width: 899px) {
+
+    [data-testid="stSidebar"] h1 {
+        font-size: 24px !important;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 14px;
+        min-height: 100px;
+    }
+
+    .stButton button,
+    .stDownloadButton button {
+        padding: 9px 12px;
+    }
+
+    [data-testid="stSidebar"] [role="radiogroup"] label {
+        min-height: 46px;
+        padding: 10px 12px;
+    }
+}
+
+
+/* 23. REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    [data-testid="stSidebar"] [role="radiogroup"] label,
+    [data-testid="stSidebar"] [role="radiogroup"] label::before,
+    [data-testid="stMetric"],
+    .stButton button,
+    .stDownloadButton button {
+
+        animation: none !important;
+        transition: none !important;
+    }
+}
